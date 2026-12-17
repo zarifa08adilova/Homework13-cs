@@ -1,7 +1,7 @@
-delegate void ScoreInfo(Student student);
-
 class Program
 {
+    delegate void ScoreInfo(Student student);
+    
     public class Student
     {
         public string Name { get; set; }
