@@ -1,5 +1,3 @@
-﻿using static Program;
-
 delegate void ScoreInfo(Student student);
 
 class Program
